@@ -1,0 +1,146 @@
+[
+  {
+    "name": "Frontend",
+    "ar": "واجهات",
+    "feeds": [
+      {
+        "title": "CSS-Tricks",
+        "url": "https://css-tricks.com/feed/",
+        "site": "https://css-tricks.com/",
+        "category": "Frontend"
+      },
+      {
+        "title": "Smashing Magazine",
+        "url": "https://www.smashingmagazine.com/feed/",
+        "site": "https://www.smashingmagazine.com/",
+        "category": "Frontend"
+      },
+      {
+        "title": "Josh W. Comeau",
+        "url": "https://www.joshwcomeau.com/rss.xml",
+        "site": "https://www.joshwcomeau.com/",
+        "category": "Frontend"
+      },
+      {
+        "title": "Kent C. Dodds",
+        "url": "https://kentcdodds.com/blog/rss.xml",
+        "site": "https://kentcdodds.com/",
+        "category": "Frontend"
+      },
+      {
+        "title": "web.dev",
+        "url": "https://web.dev/feed.xml",
+        "site": "https://web.dev/",
+        "category": "Frontend"
+      },
+      {
+        "title": "MDN Blog",
+        "url": "https://developer.mozilla.org/en-US/blog/rss.xml",
+        "site": "https://developer.mozilla.org/en-US/blog/",
+        "category": "Frontend"
+      }
+    ]
+  },
+  {
+    "name": "Design",
+    "ar": "تصميم",
+    "feeds": [
+      {
+        "title": "Sidebar.io",
+        "url": "https://sidebar.io/feed.xml",
+        "site": "https://sidebar.io/",
+        "category": "Design"
+      },
+      {
+        "title": "Nielsen Norman Group",
+        "url": "https://www.nngroup.com/feed/rss/",
+        "site": "https://www.nngroup.com/",
+        "category": "Design"
+      },
+      {
+        "title": "Figma Blog",
+        "url": "https://www.figma.com/blog/feed/",
+        "site": "https://www.figma.com/blog/",
+        "category": "Design"
+      },
+      {
+        "title": "A List Apart",
+        "url": "https://alistapart.com/main/feed/",
+        "site": "https://alistapart.com/",
+        "category": "Design"
+      },
+      {
+        "title": "UX Collective",
+        "url": "https://uxdesign.cc/feed",
+        "site": "https://uxdesign.cc/",
+        "category": "Design"
+      }
+    ]
+  },
+  {
+    "name": "Backend & DevOps",
+    "ar": "سيرفرات",
+    "feeds": [
+      {
+        "title": "Cloudflare Blog",
+        "url": "https://blog.cloudflare.com/rss/",
+        "site": "https://blog.cloudflare.com/",
+        "category": "Backend & DevOps"
+      },
+      {
+        "title": "Vercel Blog",
+        "url": "https://vercel.com/atom",
+        "site": "https://vercel.com/blog",
+        "category": "Backend & DevOps"
+      },
+      {
+        "title": "The GitHub Blog",
+        "url": "https://github.blog/feed/",
+        "site": "https://github.blog/",
+        "category": "Backend & DevOps"
+      },
+      {
+        "title": "Netlify Blog",
+        "url": "https://www.netlify.com/blog/index.xml",
+        "site": "https://www.netlify.com/blog/",
+        "category": "Backend & DevOps"
+      }
+    ]
+  },
+  {
+    "name": "General Tech",
+    "ar": "تقنية",
+    "feeds": [
+      {
+        "title": "The Pragmatic Engineer",
+        "url": "https://blog.pragmaticengineer.com/rss/",
+        "site": "https://blog.pragmaticengineer.com/",
+        "category": "General Tech"
+      },
+      {
+        "title": "Hacker News Best",
+        "url": "https://hnrss.org/best",
+        "site": "https://news.ycombinator.com/",
+        "category": "General Tech"
+      }
+    ]
+  },
+  {
+    "name": "AI & ML",
+    "ar": "ذكاء اصطناعي",
+    "feeds": [
+      {
+        "title": "Simon Willison's Weblog",
+        "url": "https://simonwillison.net/atom/everything/",
+        "site": "https://simonwillison.net/",
+        "category": "AI & ML"
+      },
+      {
+        "title": "Hugging Face Blog",
+        "url": "https://huggingface.co/blog/feed.xml",
+        "site": "https://huggingface.co/blog",
+        "category": "AI & ML"
+      }
+    ]
+  }
+]
