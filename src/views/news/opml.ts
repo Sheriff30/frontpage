@@ -1,9 +1,9 @@
+import { type Element, isTag } from 'domhandler';
 import { DomUtils, parseDocument } from 'htmlparser2';
 
 import type { Category, Follow, OpmlFeed } from '@app-types';
 
 export type OpmlFile = { feeds: OpmlFeed[]; repeats: number };
-type Element = ReturnType<typeof DomUtils.findAll>[number];
 
 const attribute = (element: Element, ...names: string[]) => {
   for (const [name, value] of Object.entries(element.attribs)) if (names.includes(name.toLowerCase()) && value.trim()) return value.trim();
@@ -19,7 +19,7 @@ export const readOpml = (text: string): OpmlFile | null => {
   const file: OpmlFile = { feeds: [], repeats: 0 };
   const walk = (element: Element, folder: string) => {
     for (const child of element.children) {
-      if (!DomUtils.isTag(child) || child.name.toLowerCase() !== 'outline') continue;
+      if (!isTag(child) || child.name.toLowerCase() !== 'outline') continue;
       const url = attribute(child, 'xmlurl', 'url')
         .replace(/^feed:(?:\/\/)?(?=https?:)/i, '')
         .replace(/^feed:/i, 'https:');

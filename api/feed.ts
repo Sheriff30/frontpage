@@ -4,6 +4,7 @@ import https from 'node:https';
 import { BlockList, isIP, type LookupFunction } from 'node:net';
 import { brotliDecompressSync, gunzipSync, inflateSync } from 'node:zlib';
 
+import { type Element, isTag } from 'domhandler';
 import { decodeHTML } from 'entities';
 import { DomUtils, parseDocument } from 'htmlparser2';
 
@@ -206,10 +207,9 @@ const read = async (start: URL): Promise<Kept> => {
 
 // ---------------------------------------------------------------- reading
 
-const isTag = DomUtils.isTag;
 const local = (name: string) => name.toLowerCase();
 const childrenOf = (node: Node, ...names: string[]) =>
-  ('children' in node ? node.children : []).filter((child) => isTag(child) && names.includes(local(child.name)));
+  ('children' in node ? node.children : []).filter((child): child is Element => isTag(child) && names.includes(local(child.name)));
 /** The first of these that says something, in the order they are asked for. */
 const textIn = (node: Node, ...names: string[]) => {
   for (const name of names)
