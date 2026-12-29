@@ -2,7 +2,7 @@
 
 Every blog, newsletter and changelog you follow, on one calm front page.
 
-**Live:** https://LIVE
+**Live:** https://frontpage-six-eosin.vercel.app
 
 ## What it does
 
